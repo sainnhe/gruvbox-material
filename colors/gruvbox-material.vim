@@ -10,7 +10,7 @@
 let s:configuration = gruvbox_material#get_configuration()
 let s:palette = gruvbox_material#get_palette(s:configuration.background, s:configuration.foreground, s:configuration.colors_override)
 let s:path = expand('<sfile>:p') " the path of this script
-let s:last_modified = 'Sun Jan  4 09:52:25 UTC 2026'
+let s:last_modified = 'Wed Dec 23 16:38:19 UTC 2026'
 let g:gruvbox_material_loaded_file_types = []
 
 if !(exists('g:colors_name') && g:colors_name ==# 'gruvbox-material' && s:configuration.better_performance)
@@ -1578,6 +1578,7 @@ elseif s:configuration.float_style ==# 'blend'
   endif
 else
   call gruvbox_material#highlight('MiniFilesTitle', s:palette.grey2, s:palette.bg5)
+  call gruvbox_material#highlight('MiniFilesCursorLine', s:palette.none, s:palette.bg5)
 endif
 call gruvbox_material#highlight('MiniHipatternsFixme', s:palette.bg0, s:palette.red, 'bold')
 call gruvbox_material#highlight('MiniHipatternsHack', s:palette.bg0, s:palette.yellow, 'bold')
@@ -1611,6 +1612,7 @@ elseif s:configuration.float_style ==# 'blend'
 else
   call gruvbox_material#highlight('MiniPickPromptPrefix', s:palette.orange, s:palette.bg3)
   call gruvbox_material#highlight('MiniPickPromptCaret', s:palette.blue, s:palette.bg3)
+  call gruvbox_material#highlight('MiniPickMatchCurrent', s:palette.none, s:palette.bg5)
 endif
 call gruvbox_material#highlight('MiniStarterCurrent', s:palette.none, s:palette.none, 'nocombine')
 call gruvbox_material#highlight('MiniStatuslineDevinfo', s:palette.grey2, s:palette.bg_statusline2)
